@@ -55,10 +55,6 @@
 				"name": "Metodo",
 				"type": "nvarchar"
 			}
-		],
-		"typeProperties": {
-			"schema": "dbo",
-			"table": "DemandaParadasAzure"
-		}
+		]
 	}
 }
